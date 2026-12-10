@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f121d;
+    color: #f5f6fb;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #171d2d;
+    padding: 20px 6%;
+    border-bottom: 1px solid #30384a;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+}
+
+.logo strong,
+.banner h1 span,
+.etiqueta {
+    color: #ffd45d;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.menu a[aria-current="page"] {
+    color: #ffd45d;
+    font-weight: bold;
+}
+
+.principal {
+    width: 88%;
+    max-width: 1200px;
+    margin: 36px auto 60px;
+    min-height: 70vh;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    padding: 55px;
+    border-radius: 24px;
+    background-image: linear-gradient(125deg, #232d47, #141b2a);
+    border: 1px solid #36415b;
+}
+
+.banner-texto {
+    max-width: 640px;
+}
+
+.banner h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    margin: 15px 0 20px;
+}
+
+.banner-imagem {
+    width: 30%;
+    max-width: 260px;
+}
+
+.botao {
+    display: flex;
+    width: fit-content;
+    background-color: #ffd45d;
+    color: #171d2d;
+    padding: 12px 24px;
+    border-radius: 10px;
+    margin-top: 24px;
+    font-weight: bold;
+}
+
+.etiqueta {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.secao {
+    margin-top: 44px;
+}
+
+.secao h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.grade-elementos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.elemento,
+.membro,
+.grade-tecnologias article {
+    background-color: #1a2132;
+    border-radius: 16px;
+    padding: 23px;
+}
+
+.elemento {
+    border: 1px solid var(--cor-elemento);
+}
+
+.elemento .simbolo {
+    font-size: 36px;
+}
+
+.elemento h3,
+.elemento a {
+    color: var(--cor-elemento);
+}
+
+.elemento p {
+    margin: 10px 0 18px;
+    color: #d5d9e3;
+}
+
+.sobre {
+    background-color: #171d2d;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.sobre a {
+    color: #ffd45d;
+    text-decoration: underline;
+}
+
+.grade-tecnologias,
+.grade-equipe,
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.grade-tecnologias {
+    margin: 24px 0;
+}
+
+.banner-elemento {
+    padding: 36px;
+    background-color: #1a2132;
+    border-radius: 18px;
+    border: 1px solid #36415b;
+}
+
+.banner-elemento h1 {
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.membro {
+    text-align: center;
+}
+
+.membro img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.membro h2 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.membro p {
+    margin-bottom: 12px;
+}
+
+.membro a,
+.rodape a {
+    color: #ffd45d;
+    text-decoration: underline;
+}
+
+.rodape {
+    background-color: #171d2d;
+    text-align: center;
+    padding: 24px;
+    color: #d5d9e3;
+    border-top: 1px solid #30384a;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+
+    .grade-elementos,
+    .grade-tecnologias,
+    .grade-equipe,
+    .grade-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner {
+        padding: 32px;
+    }
+
+    .banner h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecalho {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .banner {
+        flex-direction: column;
+        padding: 26px;
+    }
+
+    .banner h1,
+    .banner-elemento h1 {
+        font-size: 32px;
+    }
+
+    .banner-imagem {
+        width: 45%;
+    }
+
+    .grade-elementos,
+    .grade-tecnologias,
+    .grade-equipe,
+    .grade-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre,
+    .banner-elemento {
+        padding: 22px;
+    }
+}
