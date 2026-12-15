@@ -1,0 +1,69 @@
+.tema-fogo .banner-elemento {
+    border-color: #ff916d;
+}
+
+.tema-fogo .banner-elemento h1 {
+    color: #ff916d;
+}
+
+.tema-agua .banner-elemento {
+    border-color: #74c9ff;
+}
+
+.tema-agua .banner-elemento h1 {
+    color: #74c9ff;
+}
+
+.tema-terra .banner-elemento {
+    border-color: #e0b47b;
+}
+
+.tema-terra .banner-elemento h1 {
+    color: #e0b47b;
+}
+
+.tema-planta .banner-elemento {
+    border-color: #8bd6a0;
+}
+
+.tema-planta .banner-elemento h1 {
+    color: #8bd6a0;
+}
+
+
+.tipo.fire {
+    background-color: #aa3824;
+}
+
+.tipo.water {
+    background-color: #235fa2;
+}
+
+.tipo.ground,
+.tipo.rock {
+    background-color: #79522e;
+}
+
+.tipo.grass {
+    background-color: #286a3d;
+}
+
+.tipo.poison {
+    background-color: #723b91;
+}
+
+.tipo.flying {
+    background-color: #515f94;
+}
+
+.tipo.bug {
+    background-color: #526318;
+}
+
+.tipo.normal {
+    background-color: #5f626b;
+}
+
+.tipo.electric {
+    background-color: #806000;
+}
